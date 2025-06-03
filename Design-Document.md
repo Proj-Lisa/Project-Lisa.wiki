@@ -148,8 +148,8 @@ Combinations
 * Best result possible only with all missions completed
 
 Reward
-* clearly advantageous start for next level
-* score bonus
+* Clearly advantageous start for next level
+* Score bonus
 
 ### Endgame
 Mona runs around each block. When she advances, she moves to a new region. Eventually, she runs around her whole neighborhood.
@@ -331,10 +331,14 @@ In this modern wizard city, fairies and other spiritual beings help wizards buil
 
 ### Backstory Leading up to Game Start
 
-Though a fairy, Mona is not assigned to anyone. But she yearns to help, so she makes busy helping around her neighborhood.
+Though a fairy, Mona is not assigned to anyone. But she yearns to help, so she makes busy helping around her neighborhood. 
 
 ### Key Characters
 1. Mona
+ - Traits:
+   a. She is a gambling addict.
+   b. She hates the color magenta (which is also the color of her hair).
+   c. 
 2. McMurphy
 
 ### Minor Characters
@@ -353,7 +357,9 @@ Aim for Launch Intro and Region 1 Complete for demo to signify the beginning and
 2. Region 1 Start: Welcome to the neighborhood. Let's go!
 3. Region 1 Complete: Yeah! Score tallies as Mona runs down the street. On to the next block.
 
-###Endings
+/shot down \/
+
+### Endings
 **Base Game**: Mona tries to complete levels before McMurphy can mess them up.
 * 0% Bad Ending: McMurphy ruins everything, and the neighborhood falls into chaos. McMurphy's sad: he didn't mean to!
 * Good Ending: Mona keeps McMurphy out of serious trouble. Her town does not feel much better off though, and McMurphy seems encouraged to keep going.
@@ -372,3 +378,10 @@ Aim for Launch Intro and Region 1 Complete for demo to signify the beginning and
 ## Engine
 ### Godot
 (Elaborate more about godot and how to set it up! - Sarthak)
+
+## 06/03 Minutes
+# Character
+- Radiant glow the same behind every big collectable (fetch them and bring it back to the quest bringer)
+- Pickups can be different for each level (for eg. coffee for 1 and batteries for the second)
+- Major Collectables: Coffee, batteries, cat, cards, etc.
+- Pickups: Orbs for mona to speed up.
